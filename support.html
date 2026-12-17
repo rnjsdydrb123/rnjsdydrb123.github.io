@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support – Iron Anvil Studio</title>
-  <meta name="description" content="Support and contact for Iron Anvil Studio Unity assets.">
-  <meta property="og:title" content="Support – Iron Anvil Studio">
-  <meta property="og:description" content="Support and contact for Iron Anvil Studio Unity assets.">
-  <meta property="og:image" content="https://rnjsdydrb123.github.io/img/social.jpg">
+  <title>Support & FAQ – Iron Anvil Studio</title>
+  <meta name="description" content="Technical support, compatibility guide, and FAQ for all Iron Anvil Studio Unity &amp; 3D assets.">
+  <meta property="og:title" content="Support &amp; FAQ – Iron Anvil Studio">
+  <meta property="og:description" content="Technical support, compatibility guide, and FAQ for all Iron Anvil Studio Unity &amp; 3D assets.">
+  <meta property="og:image" content="https://rnjsdydrb123.github.io/img/thumb/warbirds-cover.jpg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <link rel="canonical" href="https://rnjsdydrb123.github.io/support.html">
@@ -45,9 +45,9 @@
   <main>
     <div class="hero small">
       <div class="wrap">
-        <p class="eyebrow">Support</p>
-        <h1>Help and contact</h1>
-        <p class="lead">Something not working in one of my assets, or a question before you buy? Send an email.</p>
+        <p class="eyebrow">Support & Documentation</p>
+        <h1>Help, Compatibility & Contact</h1>
+        <p class="lead">Need help with WW2 Warbirds Mega Pack, AetherForge, Cinematic Look Studio, WW2 Buildings, or any Iron Anvil Studio release? Send an email with your Unity version and screenshot.</p>
       </div>
     </div>
 
@@ -56,21 +56,24 @@
         <div>
           <h2>Contact</h2>
           <div class="contact-box">
-            <p class="eyebrow">Email</p>
+            <p class="eyebrow">Support Email</p>
             <p class="mail"><a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></p>
-            <p class="muted" style="margin-bottom: 0;">I reply in English or Korean.</p>
+            <p class="muted" style="margin-bottom: 12px;">Replies in English or Korean (usually within 24–48 hours).</p>
+            <div class="store-actions">
+              <a class="btn" href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity ↗</a>
+              <a class="btn" href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH ↗</a>
+              <a class="btn" href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io ↗</a>
+            </div>
           </div>
         </div>
         <div>
-          <h2>Reporting a bug</h2>
-          <p>Please include:</p>
+          <h2>When reporting an issue</h2>
+          <p>To help us reproduce and fix it quickly, please include:</p>
           <ol class="steps">
-            <li><strong>Asset name and version</strong> (shown in the Package Manager)</li>
-            <li><strong>Unity version</strong></li>
-            <li><strong>Render pipeline</strong>: URP or Built-in</li>
-            <li><strong>What happened</strong> and what you expected</li>
-            <li><strong>A screenshot</strong>, and the Console error text if there is one</li>
-            <li>Your <strong>Asset Store invoice number</strong> for questions about a purchase</li>
+            <li><strong>Product name & version</strong> (e.g., WW2 Warbirds Mega Pack v1.0.0, AetherForge v1.1)</li>
+            <li><strong>Store purchased from</strong> (Unity Asset Store, Fab, BOOTH, or itch.io) + invoice/order number if applicable</li>
+            <li><strong>Engine / Unity version & Render Pipeline</strong> (e.g., Unity 6000.0.85f1 URP 17.0, Unity 6000.3.27f1 URP 17.3, Blender, UE5)</li>
+            <li><strong>What happened</strong> vs what you expected (with Console error log or screenshot)</li>
           </ol>
         </div>
       </div>
@@ -78,27 +81,35 @@
 
     <section class="faq">
       <div class="wrap">
-        <h2>FAQ</h2>
-        <p class="sub">Common questions about WW2 Aircraft Mega Pack.</p>
+        <h2>Frequently Asked Questions</h2>
+        <p class="sub">Compatibility, multi-engine formats, licensing, and usage across Iron Anvil Studio packs.</p>
         <details>
-          <summary>Which Unity versions and render pipelines are supported?</summary>
-          <p>Unity 6.0 or newer, with the Universal Render Pipeline (URP) or the Built-in Render Pipeline. HDRP is not supported.</p>
+          <summary>Which Unity versions and render pipelines are supported by each pack?</summary>
+          <p><strong>WW2 Warbirds Mega Pack (v1.0.0):</strong> Unity 6000.0 LTS+ URP (17.0+, Linear color space). Built-in RP/HDRP/UE5/Blender/Godot/VRChat users can use the FBX 2K PBR and GLB editions.<br><strong>AetherForge VFX Mega Pack (v1.1):</strong> Unity 6000.0 / 6000.3 / 6000.7 in both Built-in RP and URP (no VFX Graph needed).<br><strong>Cinematic Look Studio (v1.0):</strong> Requires <strong>Unity 6000.3+ (URP 17.3+ Render Graph)</strong>. Unity 6000.0 LTS, Built-in RP, and HDRP are not supported.<br><strong>WW2 Buildings Exterior Mega Pack:</strong> Unity 6000.0+ URP & Built-in RP.</p>
         </details>
         <details>
-          <summary>Can the aircraft fly on their own?</summary>
-          <p>No. The pack has models, moving parts and effects, but no flight model, AI or damage system. Your own flight code sends pitch, yaw, roll and throttle, and the control surfaces, propellers and gear follow.</p>
+          <summary>WW2 Warbirds: What is the difference from the earlier WW2 Aircraft Mega Pack?</summary>
+          <p>WW2 Warbirds Mega Pack (57 aircraft) is an overhauled edition featuring 4-level LODGroups (with merged distant parts on LOD2/LOD3), refined panel/canopy finishes, named Legacy animation clips, a lightweight SingleAircraft demo, and standardized multi-engine FBX (2K PBR / UE5 ORM) & GLB archives.</p>
         </details>
         <details>
-          <summary>Do the canopies open?</summary>
-          <p>No. Canopies are fixed on every aircraft.</p>
+          <summary>WW2 Warbirds: Do the aircraft include flight physics, audio, or detailed cockpit interiors?</summary>
+          <p>No. Models are built for exterior, third-person, and dogfight views with simplified fixed canopies. Flight physics, player controllers, gameplay colliders, and audio are excluded so you can plug them directly into your own flight system. Note: ID 019 has partial landing gear retraction, and ID 032 has a static hull without embedded clips.</p>
         </details>
         <details>
-          <summary>Can I use the assets in a commercial game?</summary>
-          <p>Yes. Assets bought on the Unity Asset Store can be used in commercial projects under the standard Asset Store EULA.</p>
+          <summary>BOOTH split FBX downloads: Why are there two FBX ZIP files for WW2 Warbirds?</summary>
+          <p>To comply with BOOTH’s 1.2 GB per-file limit, the FBX 2K PBR v1.01 archive is split into two standard ZIPs (<code>Part1_001_031.zip</code> and <code>Part2_032_059.zip</code>). <strong>Shared_Textures</strong> are inside Part2, so extract both ZIPs into the same folder to restore the complete structure.</p>
         </details>
         <details>
-          <summary>How do I get a refund?</summary>
-          <p>Purchases are handled by the Unity Asset Store, so refunds follow the Asset Store refund policy. You can email me first and I'll help where I can.</p>
+          <summary>Cinematic Look Studio: Do the rain, neon station, or forest models apply to my own scene?</summary>
+          <p>No. The bundled 5 sample scenes (Last Tram, Saltwind, Woodland Studio, First Light, Sunspool) include demo scenery, rain, and water solely for testing. Applying a look to your own scene non-destructively adds color grading, post-processing, and optional per-camera Render Graph sun shafts / click-to-focus Bokeh on top of your existing lighting and materials.</p>
+        </details>
+        <details>
+          <summary>Can I use these assets in commercial games, videos, or VRChat worlds?</summary>
+          <p>Yes! All paid releases may be used in commercial and non-commercial games, films, streams, and interactive worlds under the respective storefront license (Unity Asset Store EULA, Fab Standard/Pro License, BOOTH/itch.io commercial use). Redistributing or reselling raw source files as standalone assets or using them for AI training datasets is prohibited.</p>
+        </details>
+        <details>
+          <summary>How do refunds work?</summary>
+          <p>Purchases and refunds are handled directly by each storefront (Unity Asset Store, Fab, itch.io, or BOOTH) under their respective refund policies. If you run into any technical issue or file defect, email us first at rnjsdydrb123@gmail.com and we will help promptly.</p>
         </details>
       </div>
     </section>
@@ -107,7 +118,7 @@
   <footer class="site">
     <div class="wrap">
       <span>© 2026 Iron Anvil Studio</span>
-      <span><a href="support.html">Support</a> · <a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></span>
+      <span><a href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity</a> · <a href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH</a> · <a href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io</a> · <a href="https://www.youtube.com/channel/UCRYMuJYEPkWRJ3UPcUU2CSw" target="_blank" rel="noopener">YouTube</a> · <a href="support.html">Support</a> · <a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></span>
     </div>
   </footer>
 

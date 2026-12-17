@@ -294,3 +294,15 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
   .lightbox figure { padding: 64px 8px 16px; }
   .lightbox .prev, .lightbox .next { top: auto; bottom: 14px; transform: none; }
 }
+
+
+/* Iron Anvil 2026 Multi-Store Extensions */
+.store-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.pack-card + .pack-card { margin-top: 24px; }
+.pack-placeholder {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 220px; background: linear-gradient(135deg, #1b2230, #2b1d36);
+  color: #f4efe4; font-family: 'Oswald', sans-serif; font-size: 26px;
+  letter-spacing: 2px; text-align: center; padding: 24px;
+}
+.pack-placeholder small { display: block; font-family: 'Inter', sans-serif; font-size: 13px; letter-spacing: 0.5px; opacity: 0.78; margin-top: 6px; }
