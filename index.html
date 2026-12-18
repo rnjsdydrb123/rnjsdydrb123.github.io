@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Iron Anvil Studio – 3D Assets, VFX & Unity 6 Tools</title>
-  <meta name="description" content="Game-ready 3D aircraft &amp; environment packs, stylized RPG VFX, and Unity 6 URP look-dev tools by Iron Anvil Studio.">
-  <meta property="og:title" content="Iron Anvil Studio – 3D Assets, VFX &amp; Unity 6 Tools">
-  <meta property="og:description" content="Game-ready 3D aircraft &amp; environment packs, stylized RPG VFX, and Unity 6 URP look-dev tools by Iron Anvil Studio.">
-  <meta property="og:image" content="https://rnjsdydrb123.github.io/img/thumb/warbirds-cover.jpg">
+  <title>Iron Anvil Studio — Unity 6 Tools, Stylized VFX & 3D Asset Packs</title>
+  <meta name="description" content="Production-tested Unity 6 atmosphere &amp; look-dev tools, stylized RPG VFX libraries, and WWII 3D aircraft &amp; architectural packs by Iron Anvil Studio.">
+  <meta property="og:title" content="Iron Anvil Studio — Unity 6 Tools, Stylized VFX &amp; 3D Asset Packs">
+  <meta property="og:description" content="Production-tested Unity 6 atmosphere &amp; look-dev tools, stylized RPG VFX libraries, and WWII 3D aircraft &amp; architectural packs by Iron Anvil Studio.">
+  <meta property="og:image" content="https://rnjsdydrb123.github.io/img/thumb/cas-cover.jpg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <link rel="canonical" href="https://rnjsdydrb123.github.io/">
@@ -20,18 +20,18 @@
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="img/logo-128.png" alt="" width="44" height="44">
+        <img src="img/logo-128.png" alt="" width="38" height="38">
         <span>Iron Anvil Studio</span>
       </a>
       <nav class="main">
-        <a href="index.html#packs">Packs</a>
+        <a href="index.html#packs" class="active">Catalog</a>
         <a href="index.html#about">About</a>
         <a href="support.html">Support</a>
       </nav>
@@ -45,102 +45,196 @@
   <main>
     <div class="hero">
       <div class="wrap">
-        <div>
-          <p class="eyebrow">Unity Asset Store · Fab · BOOTH · itch.io</p>
-          <h1>Game-ready 3D assets, VFX & Unity 6 tools</h1>
-          <p class="lead">Iron Anvil Studio is an independent studio in South Korea building production-tested 3D vehicle & environment packs, stylized VFX libraries, and non-destructive Unity 6 editor tools.</p>
-          <div class="actions">
-            <a class="btn primary" href="#packs">Browse packs</a>
-            <a class="btn" href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity Asset Store ↗</a>
-            <a class="btn" href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH ↗</a>
-            <a class="btn" href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io ↗</a>
-            <a class="btn" href="support.html">Support & Contact</a>
+        <div class="hero-copy">
+          <p class="eyebrow">Unity Asset Store · BOOTH · itch.io · Fab</p>
+          <h1>Forged for Unity 6 & multi-engine production</h1>
+          <p class="lead">Iron Anvil Studio is an independent studio in South Korea building production-verified 3D vehicle and architectural libraries, stylized RPG VFX, and non-destructive Unity 6 look-dev tools.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#packs">Explore Catalog ↓</a>
+            <a class="btn" href="support.html">Support & Docs</a>
           </div>
+          <div class="store-strip">
+            <a class="store-chip" href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity Asset Store ↗</a>
+            <a class="store-chip" href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH ↗</a>
+            <a class="store-chip" href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io ↗</a>
+            <a class="store-chip" href="https://www.youtube.com/channel/UCRYMuJYEPkWRJ3UPcUU2CSw" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <ul class="hero-metrics">
+            <li><b>6</b><span>Flagship Releases</span></li>
+            <li><b>420+</b><span>Game-Ready Prefabs</span></li>
+            <li><b>Unity 6</b><span>URP · Built-in · FBX / GLB</span></li>
+          </ul>
         </div>
-        <ul class="mosaic">
-          <li><a href="#pack-warbirds"><img src="img/thumb/warbirds-cover.jpg" alt="WW2 Warbirds Mega Pack" width="720" height="480"></a></li>
-          <li><a href="#pack-aetherforge"><img src="img/thumb/aetherforge-cover.jpg" alt="AetherForge Stylized RPG VFX Mega Pack" width="720" height="480"></a></li>
-          <li><a href="#pack-cls"><img src="img/thumb/cls-cover.jpg" alt="Cinematic Look Studio" width="720" height="480"></a></li>
-          <li><a href="#pack-buildings"><img src="img/thumb/buildings-cover.jpg" alt="WW2 Buildings Exterior Mega Pack" width="720" height="480"></a></li>
+        <ul class="bento-mosaic">
+          <li class="tile-lead"><a href="#pack-cas"><span class="bento-badge">NEW</span><img src="img/thumb/cas-cover.jpg" alt="Cinematic Atmosphere Studio" width="1200" height="800"><span class="bento-cap">Cinematic Atmosphere Studio</span></a></li>
+          <li class="tile-side-1"><a href="#pack-warbirds"><img src="img/thumb/warbirds-cover.jpg" alt="WW2 Warbirds Mega Pack" width="720" height="480"><span class="bento-cap">WW2 Warbirds</span></a></li>
+          <li class="tile-side-2"><a href="#pack-aetherforge"><img src="img/thumb/aetherforge-cover.jpg" alt="AetherForge: Stylized RPG VFX Mega Pack" width="720" height="480"><span class="bento-cap">AetherForge VFX</span></a></li>
+          <li class="tile-base-1"><a href="#pack-cls"><img src="img/thumb/cls-cover.jpg" alt="Cinematic Look Studio" width="720" height="480"><span class="bento-cap">Cinematic Look Studio</span></a></li>
+          <li class="tile-base-2"><a href="#pack-buildings"><img src="img/thumb/buildings-cover.jpg" alt="WW2 Buildings Exterior Mega Pack" width="720" height="480"><span class="bento-cap">WW2 Buildings Exterior</span></a></li>
         </ul>
       </div>
     </div>
 
-    <section id="packs">
+    <section id="packs" class="catalog-section">
       <div class="wrap">
-        <h2>Released & Flagship Packs</h2>
-        <p class="sub">Available across Unity Asset Store, BOOTH, itch.io, and Fab (in review). Every pack includes documentation and playable demo scenes.</p>
-        <div class="category" id="cat-aircraft">
-          <h3>3D Vehicles & Aircraft</h3>
-          <article class="pack-card" id="pack-warbirds">
-            <a class="pack-img" href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener"><img src="img/thumb/warbirds-cover.jpg" alt="WW2 Warbirds Mega Pack" width="720" height="480" loading="lazy"></a>
-            <div class="pack-body">
-              <span class="tag">LIVE on Unity Asset Store · BOOTH · itch.io (50% Launch Sale)</span>
-              <h4 lang="en"><a href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener">WW2 Warbirds Mega Pack</a></h4>
-              <p>57 WWII-inspired aircraft with 4-level LODs, 2K PBR maps, toggleable markings, animated propellers/landing gear, 21 VFX prefabs, and Hangar + SingleAircraft demos. Multi-format Unity URP, FBX 2K PBR, and GLB available.</p>
-              <ul class="chips"><li>57 aircraft</li><li>4 LODs</li><li>2K PBR</li><li>Unity 6 URP / FBX / GLB</li></ul>
-              <div class="store-actions"><a class="btn primary" href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn" href="https://ironanvilstudio.booth.pm/items/9420649" target="_blank" rel="noopener">BOOTH (Unity+FBX+GLB) ↗</a><a class="btn" href="https://iron-anvil-studio.itch.io/ww2-warbirds-mega-pack" target="_blank" rel="noopener">itch.io ↗</a><a class="btn" href="https://youtu.be/UTnIOU4VORM" target="_blank" rel="noopener">YouTube Trailer ↗</a></div>
-            </div>
-          </article>
-          <article class="pack-card" id="pack-ww2-aircraft-legacy">
-            <a class="pack-img" href="packs/ww2-aircraft-mega-pack.html"><img src="img/thumb/cover.jpg" alt="WW2 Aircraft Mega Pack (Legacy 59-Plane Edition)" width="720" height="480" loading="lazy"></a>
-            <div class="pack-body">
-              <span class="tag">Legacy Edition (itch.io)</span>
-              <h4 lang="en"><a href="packs/ww2-aircraft-mega-pack.html">WW2 Aircraft Mega Pack (Legacy 59-Plane Edition)</a></h4>
-              <p>Earlier 59-plane Built-in + URP edition (3 LODs, 2 paint schemes, 10 ordnance prefabs). For new projects with 4 LODs and FBX/GLB support, see WW2 Warbirds Mega Pack above.</p>
-              <ul class="chips"><li>59 aircraft</li><li>3 LODs</li><li>Legacy Built-in + URP</li></ul>
-              <div class="store-actions"><a class="btn primary" href="packs/ww2-aircraft-mega-pack.html">Legacy spec page →</a><a class="btn" href="https://iron-anvil-studio.itch.io/ww2-aircraft-mega-pack" target="_blank" rel="noopener">itch.io ↗</a></div>
-            </div>
-          </article>
+        <p class="eyebrow">Asset Catalog</p>
+        <h2>Flagship Releases</h2>
+        <p class="sub">Filter by discipline or browse the full studio lineup. Every release ships with clean documentation and playable Unity demo scenes.</p>
+        <div class="filter-dock" role="group" aria-label="Filter packs by category">
+          <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">All<span class="tab-count">6</span></button>
+          <button class="filter-tab" type="button" data-filter="tools" aria-pressed="false">Unity 6 Tools & Shaders<span class="tab-count">2</span></button>
+          <button class="filter-tab" type="button" data-filter="vfx" aria-pressed="false">Stylized VFX<span class="tab-count">2</span></button>
+          <button class="filter-tab" type="button" data-filter="aircraft" aria-pressed="false">3D Vehicles & Aircraft<span class="tab-count">1</span></button>
+          <button class="filter-tab" type="button" data-filter="environments" aria-pressed="false">3D Environments & Buildings<span class="tab-count">1</span></button>
         </div>
-        <div class="category" id="cat-vfx">
-          <h3>Stylized VFX</h3>
-          <article class="pack-card" id="pack-aetherforge">
-            <a class="pack-img" href="https://iron-anvil-studio.itch.io/aetherforge-stylized-rpg-vfx-mega-pack" target="_blank" rel="noopener"><img src="img/thumb/aetherforge-cover.jpg" alt="AetherForge: Stylized RPG VFX Mega Pack" width="720" height="480" loading="lazy"></a>
-            <div class="pack-body">
-              <span class="tag">LIVE on itch.io · BOOTH · In Review on Unity & Fab</span>
-              <h4 lang="en"><a href="https://iron-anvil-studio.itch.io/aetherforge-stylized-rpg-vfx-mega-pack" target="_blank" rel="noopener">AetherForge: Stylized RPG VFX Mega Pack</a></h4>
-              <p>141 stylized RPG VFX prefabs (70 one-shots + 71 continuous), 5 timed 6-second sequences with synced 48kHz stereo WAV audio, searchable in-editor VFX Browser, and non-destructive per-instance color controls.</p>
-              <ul class="chips"><li>141 prefabs</li><li>5 WAV sequences</li><li>Built-in + URP</li><li>Unity 6.0+</li></ul>
-              <div class="store-actions"><a class="btn primary" href="https://iron-anvil-studio.itch.io/aetherforge-stylized-rpg-vfx-mega-pack" target="_blank" rel="noopener">itch.io ↗</a><a class="btn" href="https://ironanvilstudio.booth.pm/items/9420439" target="_blank" rel="noopener">BOOTH ↗</a><a class="btn" href="https://youtu.be/jxXDEjp5Yzs" target="_blank" rel="noopener">Showreel ↗</a><a class="btn" href="https://youtu.be/i9Vbz5up4vU" target="_blank" rel="noopener">Walkthrough ↗</a></div>
-            </div>
-          </article>
-          <article class="pack-card" id="pack-impact-forge">
-            <div class="pack-img pack-placeholder"><span>IMPACT FORGE<br><small>15 Stylized Slash VFX</small></span></div>
-            <div class="pack-body">
-              <span class="tag">LIVE on Unity Asset Store · itch.io</span>
-              <h4 lang="en"><a href="https://assetstore.unity.com/packages/vfx/particles/spells/impact-forge-15-stylized-slash-vfx-urp-428208" target="_blank" rel="noopener">Impact Forge — 15 Stylized Slash VFX (URP)</a></h4>
-              <p>15 stylized combat slash & melee impact VFX prefabs built for Unity 6 URP with custom shaders and demo scene.</p>
-              <ul class="chips"><li>15 slash VFX</li><li>Unity 6 URP</li><li>Combat</li></ul>
-              <div class="store-actions"><a class="btn primary" href="https://assetstore.unity.com/packages/vfx/particles/spells/impact-forge-15-stylized-slash-vfx-urp-428208" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn" href="https://iron-anvil-studio.itch.io/impact-forge-unity6-urp-combat-suite" target="_blank" rel="noopener">itch.io ↗</a></div>
-            </div>
-          </article>
+        <div class="catalog-groups">
+        <div class="category" id="cat-tools" data-category="tools">
+          <div class="category-head">
+            <span class="cat-num">01</span>
+            <h3>Unity 6 Tools & Shaders</h3>
+            <span class="cat-rule" aria-hidden="true"></span>
+            <span class="cat-count">2 Releases</span>
+          </div>
+          <div class="pack-grid">
+            <article class="pack-card" id="pack-cas">
+              <a class="pack-media" href="https://iron-anvil-studio.itch.io/cinematic-atmosphere-studio" target="_blank" rel="noopener">
+                <img src="img/thumb/cas-cover.jpg" alt="Cinematic Atmosphere Studio" width="1200" height="800" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on itch.io · BOOTH · YouTube</span><span class="status-sub">Unity & Fab In Review</span>
+                </div>
+                <div class="pack-title-row">
+                  <img class="pack-icon" src="img/icons/Cinematic_Atmosphere_Studio_Icon_160x160.png" alt="" width="40" height="40" loading="lazy"><h4 lang="en"><a href="https://iron-anvil-studio.itch.io/cinematic-atmosphere-studio" target="_blank" rel="noopener">Cinematic Atmosphere Studio</a></h4>
+                </div>
+                <p class="pack-desc">One-click atmospheric staging, sky, fog, and lighting look-dev suite for Unity 6 URP and Built-in. Ships with 36 curated atmosphere looks, 21 environment prefabs, and 6 playable demo scenes including Aurelia Gallery — 100% offline.</p>
+                <ul class="pack-specs"><li>URP + Built-in</li><li>Unity 6.0–6.7</li><li>6 Demo Scenes</li><li>21 Prefabs · 36 Looks</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://iron-anvil-studio.itch.io/cinematic-atmosphere-studio" target="_blank" rel="noopener">itch.io (-50%) ↗</a><a class="btn sm" href="https://ironanvilstudio.booth.pm/items/9428994" target="_blank" rel="noopener">BOOTH (-50%) ↗</a><a class="btn sm video" href="https://youtu.be/lw83pRkeYig" target="_blank" rel="noopener">▶ Showcase</a><a class="btn sm video" href="https://youtu.be/qXKm1uLTuJY" target="_blank" rel="noopener">▶ One Click</a></div>
+              </div>
+            </article>
+            <article class="pack-card" id="pack-cls">
+              <a class="pack-media" href="https://assetstore.unity.com/packages/tools/utilities/cinematic-look-studio-446574" target="_blank" rel="noopener">
+                <img src="img/thumb/cls-cover.jpg" alt="Cinematic Look Studio" width="720" height="480" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on Unity Asset Store · BOOTH · itch.io</span>
+                </div>
+                <div class="pack-title-row">
+                  <img class="pack-icon" src="img/icons/Cinematic_Look_Studio_Icon_160x160.png" alt="" width="40" height="40" loading="lazy"><h4 lang="en"><a href="https://assetstore.unity.com/packages/tools/utilities/cinematic-look-studio-446574" target="_blank" rel="noopener">Cinematic Look Studio</a></h4>
+                </div>
+                <p class="pack-desc">Non-destructive split-screen look-dev workbench built for Unity 6.3+ URP Render Graph. Compare 24 color-graded looks across 3 camera angles with per-camera sun shafts and click-to-focus Bokeh.</p>
+                <ul class="pack-specs"><li>24 Looks</li><li>Render Graph Shafts</li><li>Click Focus</li><li>Unity 6.3+ URP</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://assetstore.unity.com/packages/tools/utilities/cinematic-look-studio-446574" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn sm" href="https://ironanvilstudio.booth.pm/items/9420583" target="_blank" rel="noopener">BOOTH ↗</a><a class="btn sm" href="https://iron-anvil-studio.itch.io/cinematic-look-studio" target="_blank" rel="noopener">itch.io ↗</a><a class="btn sm video" href="https://youtu.be/tYgz-miTeig" target="_blank" rel="noopener">▶ YouTube</a></div>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="category" id="cat-tools">
-          <h3>Unity 6 Tools & Shaders</h3>
-          <article class="pack-card" id="pack-cls">
-            <a class="pack-img" href="https://iron-anvil-studio.itch.io/cinematic-look-studio" target="_blank" rel="noopener"><img src="img/thumb/cls-cover.jpg" alt="Cinematic Look Studio" width="720" height="480" loading="lazy"></a>
-            <div class="pack-body">
-              <span class="tag">LIVE on itch.io · BOOTH · In Review on Unity & Fab</span>
-              <h4 lang="en"><a href="https://iron-anvil-studio.itch.io/cinematic-look-studio" target="_blank" rel="noopener">Cinematic Look Studio</a></h4>
-              <p>Non-destructive split-screen look-dev workbench for Unity 6.3+ URP (Render Graph). Compare 24 built-in look presets across 3 camera angles, add per-camera sun shafts, and click any surface for Bokeh focus.</p>
-              <ul class="chips"><li>24 looks</li><li>Render Graph shafts</li><li>Click focus</li><li>Unity 6.3+ URP only</li></ul>
-              <div class="store-actions"><a class="btn primary" href="https://iron-anvil-studio.itch.io/cinematic-look-studio" target="_blank" rel="noopener">itch.io ↗</a><a class="btn" href="https://ironanvilstudio.booth.pm/items/9420583" target="_blank" rel="noopener">BOOTH ↗</a><a class="btn" href="https://youtu.be/tYgz-miTeig" target="_blank" rel="noopener">YouTube Demo ↗</a></div>
-            </div>
-          </article>
+        <div class="category" id="cat-vfx" data-category="vfx">
+          <div class="category-head">
+            <span class="cat-num">02</span>
+            <h3>Stylized VFX</h3>
+            <span class="cat-rule" aria-hidden="true"></span>
+            <span class="cat-count">2 Releases</span>
+          </div>
+          <div class="pack-grid">
+            <article class="pack-card" id="pack-aetherforge">
+              <a class="pack-media" href="https://assetstore.unity.com/packages/vfx/particles/aetherforge-stylized-rpg-vfx-mega-pack-446572" target="_blank" rel="noopener">
+                <img src="img/thumb/aetherforge-cover.jpg" alt="AetherForge: Stylized RPG VFX Mega Pack" width="720" height="480" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on Unity Asset Store · BOOTH · itch.io</span>
+                </div>
+                <div class="pack-title-row">
+                  <h4 lang="en"><a href="https://assetstore.unity.com/packages/vfx/particles/aetherforge-stylized-rpg-vfx-mega-pack-446572" target="_blank" rel="noopener">AetherForge: Stylized RPG VFX Mega Pack</a></h4>
+                </div>
+                <p class="pack-desc">141 stylized RPG VFX prefabs spanning 70 one-shots and 71 continuous loops, paired with 5 synced 48kHz stereo WAV sequences, a searchable VFX Browser, and non-destructive per-instance color controls.</p>
+                <ul class="pack-specs"><li>141 Prefabs</li><li>5 WAV Sequences</li><li>Built-in + URP</li><li>Unity 6.0+</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://assetstore.unity.com/packages/vfx/particles/aetherforge-stylized-rpg-vfx-mega-pack-446572" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn sm" href="https://ironanvilstudio.booth.pm/items/9420439" target="_blank" rel="noopener">BOOTH ↗</a><a class="btn sm" href="https://iron-anvil-studio.itch.io/aetherforge-stylized-rpg-vfx-mega-pack" target="_blank" rel="noopener">itch.io ↗</a><a class="btn sm video" href="https://youtu.be/jxXDEjp5Yzs" target="_blank" rel="noopener">▶ Showreel</a><a class="btn sm video" href="https://youtu.be/i9Vbz5up4vU" target="_blank" rel="noopener">▶ Walkthrough</a></div>
+              </div>
+            </article>
+            <article class="pack-card" id="pack-impact-forge">
+              <a class="pack-media" href="https://assetstore.unity.com/packages/vfx/particles/spells/impact-forge-15-stylized-slash-vfx-urp-428208" target="_blank" rel="noopener">
+                <img src="img/thumb/impact-forge-cover.jpg" alt="Impact Forge — 15 Stylized Slash VFX (URP)" width="1200" height="630" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on Unity Asset Store · itch.io</span>
+                </div>
+                <div class="pack-title-row">
+                  <h4 lang="en"><a href="https://assetstore.unity.com/packages/vfx/particles/spells/impact-forge-15-stylized-slash-vfx-urp-428208" target="_blank" rel="noopener">Impact Forge — 15 Stylized Slash VFX (URP)</a></h4>
+                </div>
+                <p class="pack-desc">15 high-impact stylized melee slashes and elemental combat strikes crafted for Unity 6 URP, complete with custom shaders and a ready-to-play showcase scene.</p>
+                <ul class="pack-specs"><li>15 Slash VFX</li><li>Custom Shaders</li><li>Unity 6 URP</li><li>Demo Scene</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://assetstore.unity.com/packages/vfx/particles/spells/impact-forge-15-stylized-slash-vfx-urp-428208" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn sm" href="https://iron-anvil-studio.itch.io/impact-forge-unity6-urp-combat-suite" target="_blank" rel="noopener">itch.io ↗</a></div>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="category" id="cat-environments">
-          <h3>3D Environments & Buildings</h3>
-          <article class="pack-card" id="pack-buildings">
-            <a class="pack-img" href="https://iron-anvil-studio.itch.io/ww2-buildings-exterior-mega-pack" target="_blank" rel="noopener"><img src="img/thumb/buildings-cover.jpg" alt="WW2 Buildings Exterior Mega Pack" width="720" height="480" loading="lazy"></a>
-            <div class="pack-body">
-              <span class="tag">LIVE on itch.io · Coming to Unity, Fab & BOOTH</span>
-              <h4 lang="en"><a href="https://iron-anvil-studio.itch.io/ww2-buildings-exterior-mega-pack" target="_blank" rel="noopener">WW2 Buildings Exterior Mega Pack</a></h4>
-              <p>207 exterior building & modular architectural prefabs (55 full buildings, 139 modular parts across 15 kits, 13 props), 5 demo scenes, and an illustrated 47-page catalog for Unity 6 URP & Built-in.</p>
-              <ul class="chips"><li>207 prefabs</li><li>55 buildings</li><li>URP + Built-in</li><li>Unity 6.0+</li></ul>
-              <div class="store-actions"><a class="btn primary" href="https://iron-anvil-studio.itch.io/ww2-buildings-exterior-mega-pack" target="_blank" rel="noopener">itch.io ↗</a></div>
+        <div class="category" id="cat-aircraft" data-category="aircraft">
+          <div class="category-head">
+            <span class="cat-num">03</span>
+            <h3>3D Vehicles & Aircraft</h3>
+            <span class="cat-rule" aria-hidden="true"></span>
+            <span class="cat-count">1 Release</span>
+          </div>
+          <div class="pack-grid is-single">
+            <article class="pack-card is-featured" id="pack-warbirds">
+              <a class="pack-media" href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener">
+                <img src="img/thumb/warbirds-cover.jpg" alt="WW2 Warbirds Mega Pack" width="720" height="480" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on Unity Asset Store · BOOTH · itch.io</span>
+                </div>
+                <div class="pack-title-row">
+                  <h4 lang="en"><a href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener">WW2 Warbirds Mega Pack</a></h4>
+                </div>
+                <p class="pack-desc">57 WWII-era aircraft rebuilt with 4-level LODGroups, 2K PBR maps, toggleable markings, animated propellers and landing gear, 21 combat VFX prefabs, and Hangar + SingleAircraft demos across Unity URP, FBX, and GLB.</p>
+                <ul class="pack-specs"><li>57 Aircraft</li><li>4 LODs · 2K PBR</li><li>21 VFX</li><li>URP / FBX / GLB</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://assetstore.unity.com/packages/3d/vehicles/air/ww2-warbirds-mega-pack-423906" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn sm" href="https://ironanvilstudio.booth.pm/items/9420649" target="_blank" rel="noopener">BOOTH (Unity+FBX+GLB) ↗</a><a class="btn sm" href="https://iron-anvil-studio.itch.io/ww2-warbirds-mega-pack" target="_blank" rel="noopener">itch.io ↗</a><a class="btn sm video" href="https://youtu.be/UTnIOU4VORM" target="_blank" rel="noopener">▶ Trailer</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="legacy-strip" id="pack-ww2-aircraft-legacy">
+            <div class="legacy-meta">
+              <span class="legacy-badge">Legacy</span>
+              <strong>WW2 Aircraft Mega Pack (Legacy 59-Plane)</strong>
+              <span>Earlier 3-LOD Built-in + URP edition — for new projects with 4 LODs and FBX/GLB, use WW2 Warbirds above.</span>
             </div>
-          </article>
+            <div class="legacy-links">
+              <a href="packs/ww2-aircraft-mega-pack.html">Spec Page →</a>
+              <a href="https://iron-anvil-studio.itch.io/ww2-aircraft-mega-pack" target="_blank" rel="noopener">itch.io ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="category" id="cat-environments" data-category="environments">
+          <div class="category-head">
+            <span class="cat-num">04</span>
+            <h3>3D Environments & Buildings</h3>
+            <span class="cat-rule" aria-hidden="true"></span>
+            <span class="cat-count">1 Release</span>
+          </div>
+          <div class="pack-grid is-single">
+            <article class="pack-card is-featured" id="pack-buildings">
+              <a class="pack-media" href="https://assetstore.unity.com/packages/3d/environments/ww2-buildings-exterior-mega-pack-446728" target="_blank" rel="noopener">
+                <img src="img/thumb/buildings-cover.jpg" alt="WW2 Buildings Exterior Mega Pack" width="720" height="480" loading="lazy">
+              </a>
+              <div class="pack-body">
+                <div class="status-row">
+                  <span class="status-live">LIVE on Unity Asset Store · BOOTH · itch.io</span>
+                </div>
+                <div class="pack-title-row">
+                  <img class="pack-icon" src="img/icons/WW2_Buildings_Exterior_Icon_160x160.png" alt="" width="40" height="40" loading="lazy"><h4 lang="en"><a href="https://assetstore.unity.com/packages/3d/environments/ww2-buildings-exterior-mega-pack-446728" target="_blank" rel="noopener">WW2 Buildings Exterior Mega Pack</a></h4>
+                </div>
+                <p class="pack-desc">207 European WWII exterior architectural prefabs — 55 complete buildings, 139 modular parts across 15 kits, and 13 props — with 5 playable demo scenes and an illustrated 47-page reference catalog.</p>
+                <ul class="pack-specs"><li>207 Prefabs</li><li>55 Buildings</li><li>Built-in + URP</li><li>Unity 6.0+</li></ul>
+                <div class="store-actions"><a class="btn sm primary" href="https://assetstore.unity.com/packages/3d/environments/ww2-buildings-exterior-mega-pack-446728" target="_blank" rel="noopener">Unity Asset Store ↗</a><a class="btn sm" href="https://ironanvilstudio.booth.pm/items/9425638" target="_blank" rel="noopener">BOOTH ↗</a><a class="btn sm" href="https://iron-anvil-studio.itch.io/ww2-buildings-exterior-mega-pack" target="_blank" rel="noopener">itch.io ↗</a></div>
+              </div>
+            </article>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -148,16 +242,22 @@
     <section id="about">
       <div class="wrap about">
         <div>
-          <img class="about-logo" src="img/logo-256.png" alt="Iron Anvil Studio" width="112" height="112">
-          <h2>About Iron Anvil Studio</h2>
-          <p>Iron Anvil Studio develops historical 3D vehicles and architectural kits alongside stylized RPG VFX and Unity 6 URP look-development tools.</p>
-          <p>Every flagship package is tested in clean Unity 6 projects with full C# / HLSL source, documented technical specs, and playable sample scenes ready to drop into your workflow.</p>
+          <img class="about-logo" src="img/logo-256.png" alt="Iron Anvil Studio" width="88" height="88">
+          <p class="eyebrow">The Studio</p>
+          <h2>Built like studio pipeline software</h2>
+          <p>Iron Anvil Studio crafts focused toolkits and large-scale 3D libraries for developers who care about clean hierarchy, predictable performance, and cohesive visual craft.</p>
+          <p>Every flagship package is verified in fresh Unity 6 projects with readable C# and HLSL source, honest technical specs, and immediately playable showcase scenes.</p>
+          <ul class="pillars">
+            <li><strong>Clean Unity 6 QA</strong>Tested in fresh 6000.0–6000.7 projects with zero console errors.</li>
+            <li><strong>Full Source Included</strong>Readable C# scripts, shaders, and clear technical guides.</li>
+            <li><strong>Multi-Storefront</strong>Available on Unity Asset Store, BOOTH, itch.io, and Fab.</li>
+          </ul>
         </div>
         <div class="contact-box">
-          <p class="eyebrow">Support & Contact</p>
+          <p class="eyebrow">Direct Support</p>
           <p class="mail"><a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></p>
-          <p class="muted">Pre-sale questions, bug reports, or multi-engine setup support. Replies in English or Korean.</p>
-          <a class="btn" href="support.html">Support & FAQ</a>
+          <p class="muted">Pre-sale questions, bug reports, or multi-engine setup support. Replies in English or Korean within 24–48 hours.</p>
+          <a class="btn" href="support.html">Support & FAQ →</a>
         </div>
       </div>
     </section>
@@ -166,7 +266,7 @@
   <footer class="site">
     <div class="wrap">
       <span>© 2026 Iron Anvil Studio</span>
-      <span><a href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity</a> · <a href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH</a> · <a href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io</a> · <a href="https://www.youtube.com/channel/UCRYMuJYEPkWRJ3UPcUU2CSw" target="_blank" rel="noopener">YouTube</a> · <a href="support.html">Support</a> · <a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></span>
+      <span><a href="https://assetstore.unity.com/publishers/163552" target="_blank" rel="noopener">Unity Asset Store</a> · <a href="https://ironanvilstudio.booth.pm/" target="_blank" rel="noopener">BOOTH</a> · <a href="https://iron-anvil-studio.itch.io/" target="_blank" rel="noopener">itch.io</a> · <a href="https://www.youtube.com/channel/UCRYMuJYEPkWRJ3UPcUU2CSw" target="_blank" rel="noopener">YouTube</a> · <a href="support.html">Support</a> · <a href="mailto:rnjsdydrb123@gmail.com">rnjsdydrb123@gmail.com</a></span>
     </div>
   </footer>
 

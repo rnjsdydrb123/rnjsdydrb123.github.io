@@ -1,6 +1,7 @@
-// Language menu, and click-to-enlarge for gallery pictures.
-// Without JavaScript the menu still opens and the links open the full image.
+// Iron Anvil Studio — Language menu, interactive category filter, and gallery lightbox.
+// Progressive enhancement: without JS, language menu opens natively, all packs are visible, and lightbox links open full images.
 (function () {
+  // 1. Language menu
   var menu = document.querySelector('details.lang');
   if (menu) {
     document.addEventListener('click', function (e) {
@@ -11,6 +12,68 @@
     });
   }
 
+  // 2. Interactive category filter bar
+  var filterDock = document.querySelector('.filter-dock');
+  if (filterDock) {
+    var tabs = Array.prototype.slice.call(filterDock.querySelectorAll('.filter-tab[data-filter]'));
+    var sections = Array.prototype.slice.call(document.querySelectorAll('.category[data-category]'));
+
+    function applyFilter(cat) {
+      var valid = cat === 'all' || sections.some(function (s) { return s.getAttribute('data-category') === cat; });
+      var target = valid ? cat : 'all';
+
+      tabs.forEach(function (tab) {
+        var active = tab.getAttribute('data-filter') === target;
+        tab.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+
+      sections.forEach(function (sec) {
+        var match = target === 'all' || sec.getAttribute('data-category') === target;
+        sec.hidden = !match;
+      });
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () {
+        applyFilter(tab.getAttribute('data-filter'));
+      });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+          next.focus();
+          applyFilter(next.getAttribute('data-filter'));
+        }
+      });
+    });
+
+    // Ensure jumping to any #pack-* or #cat-* anchor reveals its section if currently filtered out
+    function revealAnchorTarget(hash) {
+      if (!hash || hash.length < 2) return;
+      var target = document.getElementById(hash.slice(1));
+      if (!target) return;
+      var owner = target.closest ? target.closest('.category[data-category]') : null;
+      if (owner && owner.hidden) {
+        applyFilter('all');
+      }
+    }
+
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a) return;
+      revealAnchorTarget(a.getAttribute('href'));
+    });
+
+    window.addEventListener('hashchange', function () {
+      revealAnchorTarget(window.location.hash);
+    });
+
+    if (window.location.hash) {
+      revealAnchorTarget(window.location.hash);
+    }
+  }
+
+  // 3. Lightbox for legacy gallery pages (packs/ww2-aircraft-mega-pack.html)
   var links = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
   var box = document.querySelector('dialog.lightbox');
   if (!links.length || !box || typeof box.showModal !== 'function') return;
